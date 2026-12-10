@@ -36,4 +36,4 @@ Thumbnail/Silhueta Cartoon.
 |Orientação|Sentido horário|
 
 ### Prazo e revisões
-Data limite para entrega: 11 de dezembro de 2026.
+Data limite para entrega: 10 de dezembro de 2026.
