@@ -39,7 +39,31 @@ Thumbnail/Silhueta Cartoon.
 
 ![Sprite Sheet](https://raw.githubusercontent.com/akr-mdc/Projeto-Final-Animaco-2D-II/refs/heads/main/Sprite%20sheet/Sprite%20sheet.png)
 
+## ANimações
+
+### Idle 1
 ![Idle 1](./GIFs/Idle_1.gif)
+
+### Idle 2
+![Idle 1](./GIFs/Idle_2.gif)
+
+### Walk
+![Idle 1](./GIFs/Walk.gif)
+
+### Run
+![Idle 1](./GIFs/Run.gif)
+
+### Jump
+![Idle 1](./GIFs/Jump.gif)
+
+### Attack
+![Idle 1](./GIFs/Attack.gif)
+
+### Hit
+![Idle 1](./GIFs/Hit.gif)
+
+### Death
+![Idle 1](./GIFs/Death.gif)
 
 ### Prazo e revisões
 Data limite para entrega: 10 de dezembro de 2026.
