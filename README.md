@@ -39,7 +39,7 @@ Thumbnail/Silhueta Cartoon.
 
 ![Sprite Sheet](https://raw.githubusercontent.com/akr-mdc/Projeto-Final-Animaco-2D-II/refs/heads/main/Sprite%20sheet/Sprite%20sheet.png)
 
-## ANimações
+## Animações
 
 ### Idle 1
 ![Idle 1](./GIFs/Idle_1.gif)
