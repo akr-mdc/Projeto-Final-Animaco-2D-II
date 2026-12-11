@@ -6,7 +6,7 @@
 Exercício de animação de personagem bidimencional para implementação em motor de jogo (*game engine*).
 
 ### Personagem
-A definir...
+Artista marcial genérico. Foco em aplicação técnica.
 
 ### Estilo visual
 Thumbnail/Silhueta Cartoon.
