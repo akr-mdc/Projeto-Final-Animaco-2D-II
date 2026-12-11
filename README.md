@@ -15,14 +15,14 @@ Thumbnail/Silhueta Cartoon.
 
 | Acão | Desenhos | Cíclica | Descrição |
 |-----------|----------|---------|-----------|
-|Idle 1 (base)|8|Sim|A definir|
-|Idle 2 (variação)|8|Sim|A definir|
-|Walk (andar)|8|Sim|A definir|
-|Run (correr)|8|Sim|A definir|
-|Jump (salto)|8|Não|A definir|
-|Attack (ataque)|8|Não|A definir|
-|Hit (dano)|8|Não|A definir|
-|Death (morte)|8|Não|A definir|
+|Idle 1|8|Sim|Animação padrão|
+|Idle 2|8|Sim|Ativa após período de inatividade|
+|Walk|8|Sim|Caminhar simples|
+|Run|8|Sim|Corrida|
+|Jump|8|Não|Salto vertical|
+|Attack|8|Não|Soco direto|
+|Hit|8|Não|Ao receber dano|
+|Death|8|Não|Morte do personagem|
 
 ### Requisitos técnicos
 
@@ -34,6 +34,10 @@ Thumbnail/Silhueta Cartoon.
 |Formato|Sequência de PNG e spritesheet|
 |Nomenclatura|personagem_ação_númeração (Exemplo: sophia_walk_01.png)|
 |Orientação|Sentido horário|
+
+## Sprite Sheet
+
+![Sprite Sheet](https://raw.githubusercontent.com/akr-mdc/Projeto-Final-Animaco-2D-II/refs/heads/main/Sprite%20sheet/Sprite%20sheet.png)
 
 ### Prazo e revisões
 Data limite para entrega: 10 de dezembro de 2026.
