@@ -39,5 +39,7 @@ Thumbnail/Silhueta Cartoon.
 
 ![Sprite Sheet](https://raw.githubusercontent.com/akr-mdc/Projeto-Final-Animaco-2D-II/refs/heads/main/Sprite%20sheet/Sprite%20sheet.png)
 
+![Idle 1](./GIFs/Idle_1.gif)
+
 ### Prazo e revisões
 Data limite para entrega: 10 de dezembro de 2026.
